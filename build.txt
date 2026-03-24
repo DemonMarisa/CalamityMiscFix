@@ -1,0 +1,6 @@
+displayName = CalamityMiscFix
+author = Lilies
+version = 0.0.0.4
+modReferences = CalamityMod, LAP
+hideCode = false
+hideResources = false

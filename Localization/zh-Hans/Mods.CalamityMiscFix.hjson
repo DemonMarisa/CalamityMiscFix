@@ -1,0 +1,71 @@
+Items: {
+	TestItem: {
+		DisplayName: 测试物品
+		Tooltip: 别碰
+	}
+}
+
+Configs: {
+	CMFConfigs: {
+		DisplayName: CalamityMiscFix 设置
+
+		FixDashDir: {
+			Label: 修改冲刺朝向
+			Tooltip: 开启后，灾厄冲刺期间不会修改玩家朝向
+		}
+
+		BanMiracleBlight: {
+			Label: 关闭超位崩解特殊效果
+			Tooltip:
+				'''
+				关闭超威崩解的特殊效果
+				他的bug真的非常多
+				'''
+		}
+
+		FixAcid: {
+			Label: 酸雨生成修复
+			Tooltip:
+				'''
+				灯笼夜会挤掉酸雨，所以当灯笼夜时使用腐蚀泪滴会没有任何效果
+				开启后使用腐蚀泪滴时会关闭灯笼夜
+				'''
+		}
+
+		BanOutScreenAbyssProjSpawn: {
+			Label: 深渊物块处于屏幕外时不会生成弹幕
+			Tooltip: 开启后，只有当对应物块在屏幕内，才会生成弹幕
+		}
+
+		FixExoSky: {
+			Label: 修正星流巨械背景
+			Tooltip: 开启后为星流巨械的背景添加一个安全性检查，避免血量出现问题时炸掉游戏
+		}
+
+		FixDeathAsh: {
+			Label: 修复灰烬粒子导致第一分形无法使用
+			Tooltip: 开启后，可以正常使用原版的第一分形
+		}
+
+		TakeoverParticleSystem: {
+			Label: 接管灾厄的粒子系统
+			Tooltip: 理论性能更好一点，但是未经过复杂测试，不建议开
+		}
+
+		FixProj: {
+			Label: 修复一些弹幕的问题
+			Tooltip:
+				'''
+				包括但不限于：
+				金源弹卡飞你的电脑，开启后存在时间600帧 - 150帧，缓解卡顿
+				艺术攻击的碰撞检测不精确（真的很不精确）
+				天蓝套的羽毛会骗伤
+				'''
+		}
+
+		BanGrandadKockBack: {
+			Label: 关闭雄祖之护强制击退Boss
+			Tooltip: ""
+		}
+	}
+}

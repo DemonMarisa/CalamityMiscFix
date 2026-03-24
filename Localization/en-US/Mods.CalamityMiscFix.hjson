@@ -1,0 +1,71 @@
+Items: {
+	TestItem: {
+		DisplayName: Test Item
+		Tooltip: dont use
+	}
+}
+
+Configs: {
+	CMFConfigs: {
+		DisplayName: Calamity Misc Fix Configs
+
+		FixDashDir: {
+			Label: Change Dash Dir
+			Tooltip: Once enabled, Calamity's dash will not be changed player dir during the Dash.
+		}
+
+		BanMiracleBlight: {
+			Label: Ban Miracle Blight Render
+			Tooltip:
+				'''
+				Turn off Miracle Blight Special visual effects 
+				He has a lot of bugs.
+				'''
+		}
+
+		FixAcid: {
+			Label: Fix Acid
+			Tooltip:
+				'''
+				Lantern Night can override Acid Rain, so using Caustic Tear during Lantern Night will have no effect. 
+				Using Caustic Tear will turn off Lantern Night.
+				'''
+		}
+
+		BanOutScreenAbyssProjSpawn: {
+			Label: Turn off Out Screen Abyss Projectile Spawn
+			Tooltip: Once enabled, Only Spawn Projectiles when Abyss tile is within the screen
+		}
+
+		FixExoSky: {
+			Label: Fix Exo Sky
+			Tooltip: add a safety check to the background of the EXO Mech to prevent the game from crashing when there are HP issues.
+		}
+
+		FixDeathAsh: {
+			Label: Fix Death Ash
+			Tooltip: Fix the bug that you can't use FirstFractal
+		}
+
+		TakeoverParticleSystem: {
+			Label: Takeover Particle System
+			Tooltip: Take over Calamity's particle system, but it hasn't undergone rigorous testing, so it is not recommended to use.
+		}
+
+		FixProj: {
+			Label: Fix some issues with the Projectiles
+			Tooltip:
+				'''
+				Including but not limited to:
+				Aruic bullets are to laggy
+				Collision detection for artattack is inaccurate
+				The Sticky Feather Aero use Global invincibility
+				'''
+		}
+
+		BanGrandadKockBack: {
+			Label: Ban Grandad Kock Back
+			Tooltip: ""
+		}
+	}
+}
